@@ -1,0 +1,7 @@
+src/
+out/
+xray/
+*.dat
+test.json
+notes.md
+.DS_Store
