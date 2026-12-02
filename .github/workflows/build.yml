@@ -30,7 +30,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Свежий тег у Loyalsoldier
         id: upstream
@@ -53,7 +53,7 @@ jobs:
             sha256sum -c "$f.sha256sum"
           done
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.upstream.outputs.skip == 'false'
         with:
           node-version: 22
